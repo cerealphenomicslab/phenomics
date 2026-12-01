@@ -39,7 +39,7 @@ layout: default
   </section>
   {%- assign led = "" | split: "" -%}
   {%- for f in site.data.projects %}{% for pr in f.items %}{% if pr.leader == p.name %}{% assign led = led | push: pr %}{% endif %}{% endfor %}{% endfor -%}
-  {%- if led.size > 0 %}
+  {%- if led.size > 0 and page.hide_led_projects != true %}
   <section class="section section--tint">
     <div class="wrap">
       <h2>{{ t.led_projects }}</h2>

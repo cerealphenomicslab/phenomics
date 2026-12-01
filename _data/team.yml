@@ -12,13 +12,13 @@
   degree: prof. dr hab.
   initials: AK
   leader: true
-  role_pl: Kierownik zespołu
-  role_en: Team leader
+  role_pl: Kierownik Zakładu Fenomiki Zbóż
+  role_en: Head of the Cereal Phenomics Team
   email: ""
   orcid: "0000-0003-0203-3458"
   researchgate: "https://www.researchgate.net/profile/Anetta-Kuczynska"
   scholar: ""
-  photo: ""
+  photo: kuczynska.jpg
 - name: Krzysztof Mikołajczak
   slug: mikolajczak
   sex: m
@@ -67,7 +67,7 @@
   orcid: "0000-0001-9701-0771"
   researchgate: "https://www.researchgate.net/profile/Sebastian-Szczepanski-2"
   scholar: "https://scholar.google.com/citations?user=Rz7BfQ8AAAAJ"
-  photo: ""
+  photo: szczepanski.jpg
 - name: Martyna Michałek
   slug: michalek
   other_names: [Martyna Bodzak]   # nazwisko panieńskie (w starszych publikacjach)

@@ -79,6 +79,20 @@ def joined_dates():
     return out
 
 
+def leader_keys():
+    """ORCID-y i (nazwisko, inicjał) kierownika zespołu (leader: true).
+    Wszystkie prace kierownika liczą się jako prace zespołu (decyzja 2026-12-02)."""
+    ids, names = set(), set()
+    for d in team_blocks():
+        if d.get("leader") == "true":
+            if d.get("orcid"):
+                ids.add(d["orcid"])
+            parts = d.get("name", "").split()
+            if len(parts) >= 2:
+                names.add((ascii_fold(parts[-1]), ascii_fold(parts[0])[:1]))
+    return ids, names
+
+
 def mark_team(authors, members):
     """Zwraca listę autorów w HTML z pogrubionymi członkami zespołu."""
     out = []
@@ -296,14 +310,18 @@ def main():
 
     members = team_members()
     joined = joined_dates()
+    lead_ids, lead_names = leader_keys()
     pubs = []
     for w in merged.values():
         cr = meta.get(w["doi"]) if w["doi"] else None
         authors_html = mark_team((cr or {}).get("authors") or [], members)
         n_team = max(authors_html.count("<strong>"), len(w["orcids"]))
+        by_leader = bool(w["orcids"] & lead_ids) or any(
+            (ascii_fold(f), ascii_fold(i)[:1]) in lead_names
+            for f, i in ((cr or {}).get("authors") or []))
         item = {
-            # cpl = co najmniej 2 członków zespołu wśród autorów; other = 1
-            "group": "cpl" if n_team >= 2 else "other",
+            # cpl = co najmniej 2 członków zespołu albo praca kierownika; other = reszta
+            "group": "cpl" if n_team >= 2 or by_leader else "other",
             "title": (cr or {}).get("title") or w["title"],
             "authors_html": authors_html,
             "journal": (cr or {}).get("journal") or w["journal"] or "",

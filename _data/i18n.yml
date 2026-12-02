@@ -24,7 +24,7 @@ pl:
   selected_publications: Wybrane publikacje
   more_in_scopus: Pełny dorobek w bazie Scopus
   pubs_cpl: Publikacje Cereal Phenomics Lab
-  pubs_cpl_note: Min. dwóch autorów z zespołu
+  pubs_cpl_note: Min. dwóch autorów z zespołu lub praca kierownika zespołu
   pubs_other: Pozostałe publikacje
   pubs_other_note: Jeden autor z zespołu
   funder: Źródło finansowania
@@ -87,7 +87,7 @@ en:
   selected_publications: Selected publications
   more_in_scopus: Full publication record in Scopus
   pubs_cpl: Cereal Phenomics Lab publications
-  pubs_cpl_note: At least two team members as authors
+  pubs_cpl_note: At least two team members as authors, or the team leader
   pubs_other: Other publications
   pubs_other_note: One team member as author
   funder: Funding

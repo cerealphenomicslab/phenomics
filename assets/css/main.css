@@ -410,3 +410,7 @@ a.person__photo img { transition: transform .25s ease; }
 
 /* Biogramy w CV wyjustowane (także na telefonie), z dzieleniem wyrazów */
 .person-cv p { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+
+/* Współpraca w projektach */
+.project__partners { margin: 8px 0 0; font-size: .85rem; color: var(--ink-soft); }
+.project__partners span { font-weight: 600; }

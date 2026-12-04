@@ -407,3 +407,6 @@ a.person__photo img { transition: transform .25s ease; }
 /* Wcięcie zwykłych list w treści (punktory nie wychodzą poza tekst na telefonie) */
 .prose ul:not([class]), .prose ol:not([class]) { padding-left: 1.4em; }
 .prose ul:not([class]) li + li, .prose ol:not([class]) li + li { margin-top: .25em; }
+
+/* Biogramy w CV wyjustowane (także na telefonie), z dzieleniem wyrazów */
+.person-cv p { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }

@@ -80,6 +80,29 @@
       title_en: "Effects of abiotic stresses on the LTP2 gene expression level in relation to lipidome and phenome in barley (Hordeum vulgare L.)"
       title_pl: "Wpływ stresów abiotycznych na poziom ekspresji genu LTP2 w odniesieniu do lipidomu i fenomu u jęczmienia (Hordeum vulgare L.)"
 
+- funder_pl: Horyzont Europa (dostęp transnarodowy, TNA)
+  funder_en: Horizon Europe – Transnational Access (TNA)
+  short: HE
+  items:
+    - program: Microbes4Climate · TNA
+      number: ROOTBAR
+      leader: Piotr Ogrodowicz
+      members: [Anetta Kuczyńska, Dominika Maryniak]
+      status: ongoing
+      title_en: "Root Microbiome in Biofilm Formation of Barley Genotypes with Contrasting Drought Tolerance"
+      title_pl: "Root Microbiome in Biofilm Formation of Barley Genotypes with Contrasting Drought Tolerance"
+      partners_pl: "Forschungszentrum Jülich (Niemcy), Uniwersytet Turyński (Włochy), Uniwersytet Minho (Portugalia)"
+      partners_en: "Forschungszentrum Jülich (Germany), University of Turin (Italy), University of Minho (Portugal)"
+    - program: AgroServ · TNA
+      number: 25-C4-Agro-TNA-060
+      leader: Piotr Ogrodowicz
+      members: [Anetta Kuczyńska, Dominika Maryniak]
+      status: ongoing
+      title_en: "Decoding barley plants’ communication via VOCs under multifactorial stress combinations"
+      title_pl: "Decoding barley plants’ communication via VOCs under multifactorial stress combinations"
+      partners_pl: "National Research Council of Italy (CNR, Neapol, Włochy); Cellular Imaging Core Facility (CELLIM), CEITEC, Uniwersytet Masaryka (Brno, Czechy); Global Change Research Institute Czeskiej Akademii Nauk (CzechGlobe, Brno, Czechy)"
+      partners_en: "National Research Council of Italy (CNR, Naples, Italy); Cellular Imaging Core Facility (CELLIM), CEITEC, Masaryk University (Brno, Czech Republic); Global Change Research Institute of the Czech Academy of Sciences (CzechGlobe, Brno, Czech Republic)"
+
 - funder_pl: Horyzont 2020 – EPPN2020 (dostęp transnarodowy)
   funder_en: Horizon 2020 – EPPN2020 Transnational Access
   short: H2020
@@ -94,10 +117,13 @@
     - program: "EPPN2020 · ID 206"
       number: FLOWroots
       leader: Piotr Ogrodowicz
+      members: [Anetta Kuczyńska]
       period: 09.2018 – 01.04.2021
       status: completed
-      title_en: "[full project title]"
-      title_pl: "[tytuł projektu po polsku]"
+      title_en: "The architecture and development of the root system in barley plants grown under drought conditions in relation to flowering acceleration"
+      title_pl: "The architecture and development of the root system in barley plants grown under drought conditions in relation to flowering acceleration"
+      partners_pl: "badania w National Plant Phenomics Centre, Aberystwyth University (Wielka Brytania); grant Horyzont 2020 nr 731013"
+      partners_en: "research conducted at the National Plant Phenomics Centre, Aberystwyth University (United Kingdom); Horizon 2020 Grant Agreement No. 731013"
     - program: "EPPN2020 · ID 154"
       number: BAIMRoot
       leader: Krzysztof Mikołajczak

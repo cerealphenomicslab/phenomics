@@ -29,6 +29,8 @@ pl:
   pubs_other_note: Jeden autor z zespołu
   funder: Źródło finansowania
   project_leader: Kierownik
+  project_members: Wykonawcy z zespołu
+  project_partners: Współpraca
   period: Okres realizacji
   ongoing: w realizacji
   completed: zakończony
@@ -92,6 +94,8 @@ en:
   pubs_other_note: One team member as author
   funder: Funding
   project_leader: Principal investigator
+  project_members: Team members
+  project_partners: Collaboration
   period: Duration
   ongoing: ongoing
   completed: completed

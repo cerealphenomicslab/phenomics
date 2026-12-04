@@ -14,8 +14,11 @@
       <h3 class="project__title">{% if page.lang == 'pl' %}{{ p.title_pl }}{% else %}{{ p.title_en }}{% endif %}</h3>
       <dl class="project__meta">
         <div><dt>{{ t.project_leader }}</dt>{%- assign lp = site.data.team | where: "name", p.leader | first -%}<dd>{% if lp and lp.degree != "" %}{{ lp.degree }} {% endif %}{{ p.leader }}</dd></div>
+        {%- if p.members %}<div><dt>{{ t.project_members }}</dt><dd>{% for m in p.members %}{%- assign mp = site.data.team | where: "name", m | first -%}{% if mp and mp.degree != "" %}{{ mp.degree }} {% endif %}{{ m }}{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>{% endif %}
         {%- if p.period %}<div><dt>{{ t.period }}</dt><dd>{{ p.period }}</dd></div>{% endif %}
       </dl>
+      {%- assign partners = p.partners_pl -%}{%- if page.lang == 'en' %}{% assign partners = p.partners_en %}{% endif %}
+      {%- if partners %}<p class="project__partners"><span>{{ t.project_partners }}:</span> {{ partners }}</p>{% endif %}
     </li>
     {%- endfor %}
   </ul>

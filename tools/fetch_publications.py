@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-import datetime
 """Pobiera publikacje członków zespołu z ORCID (i uzupełnia dane z Crossref).
 
 Czyta numery ORCID z _data/team.yml i zapisuje _data/publications_auto.json.
@@ -9,6 +8,7 @@ uda, plik nie jest nadpisywany i strona pokazuje dotychczasową listę.
 Uruchamiane automatycznie przez GitHub Actions przed każdym budowaniem strony.
 Używa wyłącznie biblioteki standardowej Pythona.
 """
+import datetime
 import json
 import os
 import re

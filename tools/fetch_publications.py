@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import datetime
 """Pobiera publikacje członków zespołu z ORCID (i uzupełnia dane z Crossref).
 
 Czyta numery ORCID z _data/team.yml i zapisuje _data/publications_auto.json.
@@ -244,11 +245,12 @@ def crossref(doi):
         details = vol + (f"({iss})" if iss else "")
     if pages:
         details = f"{details}: {pages}" if details else pages
-    # rok pierwszego ukazania się (online albo druk, co było wcześniej),
-    # żeby praca dostępna online w 2026 r. nie trafiała pod rok wydania zeszytu (2027)
-    parts = [d.get("date-parts", [[None]]) for d in (m.get("published-online"), m.get("published-print")) if d]
-    parts = [x for x in parts if x and x[0] and x[0][0]]
-    dp = min(parts, key=lambda x: x[0][0]) if parts else (m.get("issued") or {}).get("date-parts", [[None]])
+    # rok wydania drukiem jak w cytowaniu; ale gdy zeszyt jest zaplanowany na przyszły rok
+    # (praca już dostępna online), pokazujemy rok wydania online
+    dp = (m.get("published-print") or m.get("published-online") or m.get("issued") or {}).get("date-parts", [[None]])
+    online = (m.get("published-online") or {}).get("date-parts", [[None]])
+    if dp and dp[0] and dp[0][0] and dp[0][0] > datetime.date.today().year and online and online[0] and online[0][0]:
+        dp = online
     return {
         "title": clean((m.get("title") or [""])[0]),
         "journal": clean((m.get("container-title") or [""])[0]),

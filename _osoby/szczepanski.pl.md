@@ -45,4 +45,4 @@ Bada, jak rośliny reagują na stres środowiskowy na poziomie genomu i transkry
 
 ## Nagrody i wyróżnienia
 
-- 2025 – wyróżnienie rozprawy doktorskiej
+- 2025 – wyróżnienie rozprawy doktorskiej, Rada Naukowa Dyscypliny Nauki Biologiczne UAM

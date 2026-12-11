@@ -43,4 +43,4 @@ His research focuses on how plants respond to environmental stress at the genome
 
 ## Awards and distinctions
 
-- 2025 – distinction for the doctoral dissertation
+- 2025 – distinction for the doctoral dissertation, Scientific Council of the Discipline of Biological Sciences, Adam Mickiewicz University, Poznań

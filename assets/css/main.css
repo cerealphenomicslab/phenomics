@@ -414,3 +414,7 @@ a.person__photo img { transition: transform .25s ease; }
 /* Współpraca w projektach */
 .project__partners { margin: 8px 0 0; font-size: .85rem; color: var(--ink-soft); }
 .project__partners span { font-weight: 600; }
+
+/* Zdjęcia zespołu pokazywane w całości, bez przycinania (gdy proporcje inne niż 4:5) */
+.person__photo img, .person-hero__photo img { object-fit: contain; }
+.person-hero__photo { display: grid; place-items: center; }

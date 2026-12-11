@@ -42,3 +42,7 @@ Bada, jak rośliny reagują na stres środowiskowy na poziomie genomu i transkry
 - 2023 – kurs „Data visualization in R with ggplot2”, Physalia-courses
 - czerwiec 2023 – staż naukowy z bioinformatyki w Crop Research Institute w Pradze (Czechy)
 - 2019 – kurs „Adaptation Genomics”, Physalia-courses
+
+## Nagrody i wyróżnienia
+
+- 2025 – wyróżnienie rozprawy doktorskiej

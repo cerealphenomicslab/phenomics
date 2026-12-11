@@ -40,3 +40,7 @@ His research focuses on how plants respond to environmental stress at the genome
 - 2023 – course “Data visualization in R with ggplot2”, Physalia-courses
 - June 2023 – bioinformatics research stay at the Crop Research Institute, Prague (Czech Republic)
 - 2019 – course “Adaptation Genomics”, Physalia-courses
+
+## Awards and distinctions
+
+- 2025 – distinction for the doctoral dissertation

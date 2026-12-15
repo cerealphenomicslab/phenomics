@@ -8,7 +8,6 @@ uda, plik nie jest nadpisywany i strona pokazuje dotychczasową listę.
 Uruchamiane automatycznie przez GitHub Actions przed każdym budowaniem strony.
 Używa wyłącznie biblioteki standardowej Pythona.
 """
-import datetime
 import json
 import os
 import re
@@ -245,12 +244,9 @@ def crossref(doi):
         details = vol + (f"({iss})" if iss else "")
     if pages:
         details = f"{details}: {pages}" if details else pages
-    # rok wydania drukiem jak w cytowaniu; ale gdy zeszyt jest zaplanowany na przyszły rok
-    # (praca już dostępna online), pokazujemy rok wydania online
+    # rok wydania drukiem (zeszytu) jak w cytowaniu, także gdy zeszyt jest w przyszłym roku
+    # (decyzja Sebastiana 2026-12-15: Plant and Soil pod 2027, choć online w 2026)
     dp = (m.get("published-print") or m.get("published-online") or m.get("issued") or {}).get("date-parts", [[None]])
-    online = (m.get("published-online") or {}).get("date-parts", [[None]])
-    if dp and dp[0] and dp[0][0] and dp[0][0] > datetime.date.today().year and online and online[0] and online[0][0]:
-        dp = online
     return {
         "title": clean((m.get("title") or [""])[0]),
         "journal": clean((m.get("container-title") or [""])[0]),

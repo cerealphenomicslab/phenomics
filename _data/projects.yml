@@ -34,7 +34,7 @@
     - program: OPUS 21
       number: 2021/41/B/NZ9/02373
       leader: Piotr Ogrodowicz
-      period: 21.01.2022 – 20.07.2026
+      period: 21.01.2022 – 20.01.2027
       url: https://projekty.ncn.gov.pl/?projekt_id=522363
       status: ongoing
       title_en: "Dynamic phenological changes in epidermal structures of spring barley (Hordeum vulgare L.) in response to combination of biotic and abiotic stresses"
@@ -42,7 +42,7 @@
     - program: OPUS 18
       number: 2019/35/B/NZ9/00208
       leader: Anetta Kuczyńska
-      period: 27.07.2020 – 26.07.2025
+      period: 27.07.2020 – 31.03.2027
       url: https://projekty.ncn.gov.pl/?projekt_id=464300
       status: completed
       title_en: "Melatonin as a pivotal mediator for shaping root architecture and drought adaptation via modulation of phytohormones crosstalk in barley (Hordeum vulgare L.)"
@@ -96,10 +96,13 @@
     - program: AgroServ · TNA
       number: 24-C3-Agro-TNA-007
       leader: Krzysztof Mikołajczak
+      members: [Anetta Kuczyńska, Martyna Michałek]
       period: 12.08.2025 – 31.12.2027
       status: ongoing
       title_en: "Barley Adaptation to Drought: Functional Imaging and Metabolic Remodeling to Boost Photosynthesis and Phenotypic Performance"
       title_pl: "Barley Adaptation to Drought: Functional Imaging and Metabolic Remodeling to Boost Photosynthesis and Phenotypic Performance"
+      partners_pl: "ALSIA – Metapontum Agrobios Research Center (Metaponto, Włochy); ISPAAM-CNR (Portici, Włochy); PPBI, Uniwersytet w Porto (Portugalia)"
+      partners_en: "ALSIA – Metapontum Agrobios Research Center (Metaponto, Italy); ISPAAM-CNR (Portici, Italy); PPBI, University of Porto (Portugal)"
     - program: AgroServ · TNA
       number: 25-C4-Agro-TNA-060
       leader: Piotr Ogrodowicz

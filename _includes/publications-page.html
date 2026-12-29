@@ -7,8 +7,8 @@
     <div class="pubgrid">
       <div class="pubgrid__head" aria-hidden="true">
         <span></span>
-        <span class="pubgrid__h">{{ t.pubs_cpl }}<small>{{ t.pubs_cpl_note }}</small></span>
-        <span class="pubgrid__h pubgrid__h--other">{{ t.pubs_other }}<small>{{ t.pubs_other_note }}</small></span>
+        <span class="pubgrid__h">{{ t.pubs_cpl }}</span>
+        <span class="pubgrid__h pubgrid__h--other">{{ t.pubs_other }}</span>
       </div>
       {%- for y in years %}
       {%- assign cpl = y.items | where: "group", "cpl" -%}
